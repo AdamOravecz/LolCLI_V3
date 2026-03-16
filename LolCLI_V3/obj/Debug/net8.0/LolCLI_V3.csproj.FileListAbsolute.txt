@@ -1,0 +1,15 @@
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/bin/Debug/net8.0/LolCLI_V3
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/bin/Debug/net8.0/champions2017_V3.txt
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/bin/Debug/net8.0/LolCLI_V3.deps.json
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/bin/Debug/net8.0/LolCLI_V3.runtimeconfig.json
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/bin/Debug/net8.0/LolCLI_V3.dll
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/bin/Debug/net8.0/LolCLI_V3.pdb
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.AssemblyInfoInputs.cache
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.AssemblyInfo.cs
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.csproj.CoreCompileInputs.cache
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.dll
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/refint/LolCLI_V3.dll
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.pdb
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/LolCLI_V3.genruntimeconfig.cache
+/home/ubi126/RiderProjects/LolCLI_V3/LolCLI_V3/obj/Debug/net8.0/ref/LolCLI_V3.dll

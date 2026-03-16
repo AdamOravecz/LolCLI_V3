@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LolCLI_V3/1.0.0": {
+        "runtime": {
+          "LolCLI_V3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LolCLI_V3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

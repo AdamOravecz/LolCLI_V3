@@ -1,0 +1,49 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:dg="clr-namespace:Avalonia.Controls;assembly=Avalonia.Controls.DataGrid"
+        mc:Ignorable="d"
+        x:Class="LolWPF_V3.MainWindow"
+        Title="LOL hősök"
+        Width="900"
+        Height="600">
+
+    <DockPanel Margin="8">
+        <StackPanel DockPanel.Dock="Top"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Spacing="12"
+                    Margin="0,0,0,8">
+            <ComboBox x:Name="CategoryComboBox"
+                      Width="140"
+                      SelectionChanged="CategoryComboBox_SelectionChanged" />
+
+            <Button Content="Mentés"
+                    Width="100"
+                    Click="SaveButton_Click" />
+
+            <Button Content="Reset"
+                    Width="100"
+                    Click="ResetButton_Click" />
+        </StackPanel>
+
+        <dg:DataGrid x:Name="HeroesDataGrid"
+                     AutoGenerateColumns="False"
+                     IsReadOnly="True"
+                     CanUserSortColumns="True"
+                     CanUserResizeColumns="True"
+                     GridLinesVisibility="All"
+                     HeadersVisibility="All"
+                     BorderThickness="1">
+            <dg:DataGrid.Columns>
+                <dg:DataGridTextColumn Header="Name" Binding="{ReflectionBinding Name}" Width="120" />
+                <dg:DataGridTextColumn Header="Title" Binding="{ReflectionBinding Title}" Width="220" />
+                <dg:DataGridTextColumn Header="Category" Binding="{ReflectionBinding Category}" Width="100" />
+                <dg:DataGridTextColumn Header="HP" Binding="{ReflectionBinding HP}" Width="80" />
+                <dg:DataGridTextColumn Header="Movespeed" Binding="{ReflectionBinding Movespeed}" Width="100" />
+                <dg:DataGridTextColumn Header="Armor" Binding="{ReflectionBinding Armor}" Width="80" />
+            </dg:DataGrid.Columns>
+        </dg:DataGrid>
+    </DockPanel>
+</Window>
